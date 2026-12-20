@@ -7,6 +7,25 @@
     <meta name="description" content="Damien Z. Padonou – FullStack Developer, AI Engineer, MSc in Cybersecurity. Expert in distributed systems, autonomous AI agents, and secure cloud solutions.">
     <meta name="author" content="Damien Z. Padonou">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://damienpadonou.cybersds.fr/">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Damien Z. Padonou">
+    <meta property="og:url" content="https://damienpadonou.cybersds.fr/">
+    <meta property="og:title" content="Damien Z. Padonou, FullStack Developer &amp; AI Engineer">
+    <meta property="og:description" content="Développeur full-stack et ingénieur IA, MSc en cybersécurité : agents IA autonomes, systèmes distribués. FullStack Developer &amp; AI Engineer, MSc in Cybersecurity.">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ro_RO">
+    <meta property="og:image" content="https://damienpadonou.cybersds.fr/assets/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Damien Z. Padonou, FullStack Developer &amp; AI Engineer : autonomous AI agents, distributed systems, MSc Cybersecurity.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Damien Z. Padonou, FullStack Developer &amp; AI Engineer">
+    <meta name="twitter:description" content="Développeur full-stack et ingénieur IA, MSc en cybersécurité : agents IA autonomes, systèmes distribués. FullStack Developer &amp; AI Engineer, MSc in Cybersecurity.">
+    <meta name="twitter:image" content="https://damienpadonou.cybersds.fr/assets/og-image.png">
+    <meta name="twitter:image:alt" content="Damien Z. Padonou, FullStack Developer &amp; AI Engineer : autonomous AI agents, distributed systems, MSc Cybersecurity.">
     <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
